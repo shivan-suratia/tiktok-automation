@@ -1,0 +1,24 @@
+{
+  "name": "tiktok-slideshow-ocr",
+  "version": "1.0.0",
+  "description": "Extract text from TikTok slideshow images and add text overlays using OpenRouter LLM API",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "tiktok",
+    "scraper",
+    "ocr",
+    "llm",
+    "image-processing"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@tobyg74/tiktok-api-dl": "^1.0.0",
+    "axios": "^1.6.0",
+    "dotenv": "^16.3.0"
+  }
+}
